@@ -49,6 +49,3 @@ When a skater's number is active in a seat, their current penalty tally is shown
 
 ### Stats Book
 There is a Penalty Box page in the wftda stats book and now it's filled in when the stats book is exported!
-
-_Dev Note_
-If you're running the scoreboard, the crg-scoreboard_v2023.3_pbt_v0.1.zip here is fine, but if you're grabbing the source code, I forgot some files in the initial commit, so use this tag instead: https://github.com/katpet/scoreboard/releases/tag/v2023.3_pbt_v0.1.1
