@@ -22,7 +22,7 @@ If the skater selection has changed, delete the existing BoxTrip, and a new BoxT
 
 When a PBT hits the Start button, the corresponding BoxSeat does some things.
 * The associated Clock is either started for the first time or resumed if it had been temporarily stopped. If the Start happens between jams, immediately pause the clock. 
-* Jammer logic is applied! If the seat is for a jammer, we need to deal some scenarios when a jammer is in the other seat.
+* Jammer logic is applied! If the seat is for a jammer, we need to deal with some scenarios when a jammer is in the other seat.
 * A current BoxTrip is looked up, if the skater has already been selected, and the wallclock time for the BoxTrip is reset to the actual start time.
 
 **Jammer Logic**
