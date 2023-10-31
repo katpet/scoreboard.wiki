@@ -1,4 +1,4 @@
- ### Penalty Box Timer
+ ### Penalty Box Timer for CRG Scoreboard
 There is a new penalty box timer mobile interface for the CRG Scoreboard. Like the jam timer interface it integrates with the scoreboard server and allows for synchronization of timers at start and end of jams. It also integrates with the penalty lineup tracking interface and collects some data for the stats book.
 
 Open a mobile web browser and point it at: `http://scoreboard_server:8000/nso/pbt/`
