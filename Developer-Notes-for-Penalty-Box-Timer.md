@@ -33,3 +33,5 @@ The potential scenarios for jammers reduce to a few conditions.
 * Arriving jammer is turned away due to their penalty having cancelled with the sitting jammer's extra penalty.
 * The other jammer's clock has already been reduced, it can't reduce more. So new jammer starts to sit for a full penalty while current jammer keeps sitting.
 
+### User Interface
+Like the jam timer interface, the UI elements for the penalty timer interface use javascript with JQuery mobile and web sockets to update values to and from the server.
