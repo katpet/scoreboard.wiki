@@ -50,5 +50,5 @@ When a skater's number is active in a seat, their current penalty tally is shown
 ### Stats Book
 There is a Penalty Box page in the wftda stats book and now it's filled in when the stats book is exported!
 
-
+### Developer Notes
 _See here for: [Developer Notes](https://github.com/katpet/scoreboard/wiki/Developer-Notes-for-Penalty-Box-Timer)_
