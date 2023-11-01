@@ -35,3 +35,26 @@ The potential scenarios for jammers reduce to a few conditions.
 
 ### User Interface
 Like the jam timer interface, the UI elements for the penalty timer interface use javascript with JQuery mobile and web sockets to update values to and from the server.
+
+### WebSocket Channels
+**New WebSocket channels:**
+* `ScoreBoard.CurrentGame.BoxClock(*).Time`
+* `ScoreBoard.CurrentGame.BoxClock(*).Running`
+* `ScoreBoard.CurrentGame.Rule(Penalties.Duration)`
+* `ScoreBoard.CurrentGame.Team(*).BoxSeat(*).BoxSkater`
+* `ScoreBoard.CurrentGame.Team(*).BoxSeat(*).BoxSkaterPenalties`
+* `ScoreBoard.CurrentGame.Team(*).BoxSeat(*).BoxTimeChange`
+* `ScoreBoard.CurrentGame.Team(*).BoxSeat(*).StartBox`
+* `ScoreBoard.CurrentGame.Team(*).BoxSeat(*).StopBox`
+* `ScoreBoard.CurrentGame.Team(*).BoxSeat(*).ResetBox`
+* `ScoreBoard.CurrentGame.Team(*).BoxSeat(*).Started`
+
+**Existing WebSocket channels used by the Penalty Box interface:**
+* `ScoreBoard.CurrentGame.Clock(Jam).Running`
+* `ScoreBoard.CurrentGame.Team(*).AlternateName(operator)`
+* `ScoreBoard.CurrentGame.Team(*).Color(operator_fg)`
+* `ScoreBoard.CurrentGame.Team(*).Color(operator_bg)`
+* `ScoreBoard.CurrentGame.Team(*).Name`
+* `ScoreBoard.CurrentGame.Team(*).Skater(*).Role`
+* `ScoreBoard.CurrentGame.Team(*).Skater(*).RosterNumber`
+* `ScoreBoard.CurrentGame.Team(*).UniformColor`
